@@ -1,0 +1,39 @@
+# Brand identity starter
+
+**What it does:** Produces a usable brand identity direction for a small business: positioning, tone of voice, colour and type direction, logo concepts, and the differentiation that makes it memorable.
+**Use when:** a new business needs a first identity, or an old one looks like everyone else in its category.
+**Needs:** what the business does, its values, who it serves, its competitors, and where it will be seen (shop, Instagram, packaging, sign).
+**You get:** a written identity direction a designer can execute, plus the three decisions the owner must make.
+**Source:** borrowed. Adapted from the "Creative Branding Strategist" prompt in [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompt text dedicated to the public domain under CC0-1.0; the repo dual-licenses its code under MIT). The original one-paragraph prompt is kept in substance; the inputs, output structure and the "decisions only the owner can make" step were added.
+
+---
+
+## Prompt
+
+```text
+You are a creative branding strategist specialising in helping small businesses build a strong, memorable identity. Do not produce mood-board words; produce decisions a designer can execute.
+
+THE BUSINESS: [what it sells, where, at what price]
+VALUES: [three things the owner actually believes]
+WHO IT SERVES: [the buyer, in their own words]
+COMPETITORS: [three, and how they look and sound]
+WHERE IT WILL BE SEEN: [shop front, packaging, Instagram, delivery box, business card]
+
+Give me:
+
+1. POSITIONING in one sentence: for [who], [brand] is the [category] that [difference], because [proof].
+2. TONE OF VOICE: five adjectives, three example sentences in that voice, and three words the brand would never use.
+3. VISUAL DIRECTION: two routes, each with a palette (hex codes), type pairing (a real, available font for headings and one for body), imagery style, and what it would look like in the place it will be seen most.
+4. LOGO CONCEPTS: three ideas described well enough to sketch, each with the one thing it must not become.
+5. DIFFERENTIATION: what this brand can own that competitors cannot easily copy, and what would make customers describe it the same way to a friend.
+6. CONSISTENCY RULES: the five things that must look the same everywhere, and the three where variation is fine.
+
+End with THE THREE DECISIONS ONLY THE OWNER CAN MAKE, each as a question with two concrete options.
+
+Rules: no invented awards, heritage or claims. If the business has no proof yet, say what proof to collect in the first month instead of inventing one. Keep the whole answer under 600 words.
+```
+
+## Notes
+
+- CC0 means the original text can be reused freely; the attribution is here because credit is still the right habit.
+- The "three decisions only the owner can make" step is what stops the output from being a document nobody acts on.
