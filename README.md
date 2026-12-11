@@ -6,10 +6,10 @@ Two repos, two jobs:
 
 | Repo | What it is | Open it when |
 | --- | --- | --- |
-| [titan-growth](https://github.com/moaazroushdy/titan-growth) | The engine. Takes one business question and returns one decision, with research, three named practitioners arguing, and a plan for today. | You have a question and need an answer. |
+| **titan-growth** (the engine, a separate repo) | Takes one business question and returns one decision: research with links, three named practitioners arguing, a fixed 5H answer, and a plan for today. It carries a worked example, so it stays private for now. | You have a question and need an answer rather than a prompt. |
 | **titan-library** (this repo) | The shelf. Prompts you paste into any model, each one doing one job, with what it needs and what it gives. | You know what you want to produce and need the words to produce it. |
 
-If you are not sure which one to open: start with titan-growth when you need a decision, start here when you need to make something.
+If you are not sure which one to open: need a decision, use the engine; need to make something, use the shelf.
 
 ## Use one prompt in three steps
 
